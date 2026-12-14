@@ -1,54 +1,65 @@
-# Enterprise IT & Data Center Recovery Runbooks
+# Branch IT & Data Center Operations — 21-Day Field Runbook
 
-A comprehensive collection of **operational governance, hardening, and disaster recovery runbooks** for enterprise IT infrastructure and mission-critical data centers—built from 11+ years of hands-on production operations.
+A practical, field-tested **21-Day Operations & Governance Runbook** for managing enterprise branch IT and Data Center infrastructure — covering bare-metal servers, switching/routing, storage, virtualization, core Microsoft services, databases, ERP, perimeter security, and disaster recovery.
 
----
+> **Author:** [Abdelghany Omar](https://www.linkedin.com/in/abdelghany-omar/) — IT & Data Center Manager | M.Sc. Researcher in AI & Information Security
+>
+> **Language Note:** The field reference PDFs in `pdfs/` are written in **Arabic** for regional engineering teams, while all CLI commands, architectures, and technical terminology are in **English**.
 
-## Overview
+## Repository Structure
 
-Modern enterprise data centers require standardized, repeatable procedures to maintain high availability, enforce zero-trust network segmentation, and guarantee rapid recovery against hardware failures or ransomware incidents. This repository documents production-tested architectures, CLI references, policy matrices, and recovery workflows across core infrastructure layers.
+```
+branch-it-datacenter-runbook/
+├── README.md
+└── pdfs/
+    ├── Day-01-Bare-Metal-Server-Governance.pdf
+    ├── Day-02-Layer2-Switching-Network-Governance.pdf
+    └── Day-03-Layer3-Routing-Core-Switch.pdf
 
----
-
-## Infrastructure & Governance Domains
-
-| Domain | Scope & Operational Controls |
-| :--- | :--- |
-| **Bare-Metal & Server Governance** | Hardware provisioning, RAID 5/10 storage arrays, iLO/iDRAC out-of-band management isolation, firmware baselines |
-| **Layer 2/3 Switching & Networking** | Cisco IOS & Aruba/HP ProCurve governance, VLAN segmentation, STP/RSTP hardening (Root Bridge, PortFast, BPDU Guard), LACP (802.3ad), Port Security |
-| **SAN / NAS Storage** | Storage pool provisioning, LUN mapping, multipathing, capacity & IOPS health monitoring |
-| **VMware vSphere / vCenter** | ESXi cluster governance, HA/DRS policies, datastore management, snapshot hygiene, Bastion-only vCenter access |
-| **Active Directory (AD DS)** | Domain Controller health, replication checks, GPO baselines, Least Privilege & Tiered Admin model, MFA enforcement |
-| **File Servers** | NTFS/SMB permission governance, quota management, shadow copies, access auditing |
-| **Microsoft Exchange** | Mail flow & DAG health checks, queue monitoring, certificate lifecycle, database recovery |
-| **Databases (SQL Server / Oracle)** | High availability, backup/restore verification, index/job maintenance, integrity checks |
-| **Enterprise Applications (ERP / LIMS)** | **SAP S/4HANA** & **LIMS (Health Insights)** operational coordination, service dependencies, vendor escalation |
-| **FortiGate Firewalls** | Strict VLAN-to-VLAN policy matrices, elimination of `Any-to-Any` rules, IPS/Web Filtering, VPN & Bastion Host MFA |
-| **Kaspersky Endpoint Security** | Centralized policy enforcement, EDR/XDR telemetry, quarantine & incident containment |
-| **Veeam Backup & Replication** | **3-2-1-1-0** immutable & offline backup strategy, SureBackup recovery verification, ransomware recovery playbooks |
-
----
-
-## Core Security & Resilience Architecture
-
-```text
-[Management Plane Isolation: Bastion / Jump Server + App-Based MFA]
-                              │
-                              ▼
-[FortiGate NGFW: Explicit Segmentation + IPS + Zero Any-to-Any]
-                              │
-        ┌─────────────────────┼─────────────────────┐
-        ▼                     ▼                     ▼
- [Compute & Virt]      [Identity & Apps]     [Data & Recovery]
-  VMware vCenter        Active Directory      SAN / NAS Storage
-  ESXi & Bare-Metal     Exchange / File       SQL & Oracle DBs
-  Cisco / Aruba L2      SAP S/4HANA & LIMS    Veeam (3-2-1-1-0)
 ```
 
----
+## 21-Day Mastery Roadmap
 
-## Author
+### Week 1 — Core Hardware, Network & Virtualization
 
-**Abdelghany Omar**  
-IT & Data Center Manager | M.Sc. Researcher in AI & Information Security | Healthcare AI  
-- [LinkedIn](https://www.linkedin.com/in/abdelghany-omar) | [GitHub](https://github.com/Eng-AbdelghanyOmar)
+| Day | Topic | Key Focus & Technologies | Status | Reference | 
+| ----- | ----- | ----- | ----- | ----- | 
+| **01** | **Bare-Metal Server Governance** | HPE iLO / Dell iDRAC, RAID levels, out-of-band health, firmware & power checks | ✅ Published | [PDF](https://www.google.com/search?q=pdfs%2FDay-01-Bare-Metal-Server-Governance.pdf) | 
+| **02** | **Layer 2 Switching & Network Governance** | VLANs, Access vs. Trunk (ESXi VST), STP, LACP, Port Security, L1/CRC diagnostics (Cisco & Aruba) | ✅ Published | [PDF](https://www.google.com/search?q=pdfs%2FDay-02-Layer2-Switching-Network-Governance.pdf) | 
+| **03** | **Layer 3 Routing & Core Switch Governance** | Core SVIs vs. Firewall Sub-interfaces, Autostate, DHCP Relay (`giaddr`), Asymmetric Routing (`/30` Transit VLAN), L3 ACLs | ✅ Published | [PDF](https://www.google.com/search?q=pdfs%2FDay-03-Layer3-Routing-Core-Switch.pdf) | 
+| **04** | **SAN & NAS Storage Architecture** | LUN provisioning, iSCSI / FC, Multipathing (MPIO), latency & capacity governance | ⏳ Upcoming | — | 
+| **05** | **VMware ESXi & vCenter Architecture** | Hosts, Clusters, vSwitch / dvSwitch, HA/DRS, Datastores | ⏳ Upcoming | — | 
+| **06** | **VM Lifecycle & Resource Governance** | Templates, Snapshots hygiene, vMotion, CPU/RAM right-sizing | ⏳ Upcoming | — | 
+| **07** | **Week 1 Integration Review** | End-to-end hardware, network, storage & hypervisor readiness audit | ⏳ Upcoming | — | 
+
+### Week 2 — Identity, Core Services & Endpoints
+
+| Day | Topic | Key Focus & Technologies | Status | Reference | 
+| ----- | ----- | ----- | ----- | ----- | 
+| **08** | **Active Directory (AD DS)** | Domain Controllers, FSMO roles, Sites & Services, replication health | ⏳ Upcoming | — | 
+| **09** | **DNS, DHCP & Group Policy (GPO)** | Scope governance, DNS hygiene, GPO precedence & security baselines | ⏳ Upcoming | — | 
+| **10** | **File Server & Share Governance** | NTFS vs. Share permissions, DFS, quotas & access auditing | ⏳ Upcoming | — | 
+| **11** | **Exchange Server Operations** | Mail flow, Database Availability Groups (DAG), transport diagnostics | ⏳ Upcoming | — | 
+| **12** | **End-User Devices & Printers** | Workstation standards, imaging, domain join & print server governance | ⏳ Upcoming | — | 
+| **13–14** | **Week 2 Integration Review** | Identity, messaging & endpoint troubleshooting drills | ⏳ Upcoming | — | 
+
+### Week 3 — Databases, ERP, Security & Disaster Recovery
+
+| Day | Topic | Key Focus & Technologies | Status | Reference | 
+| ----- | ----- | ----- | ----- | ----- | 
+| **15** | **Enterprise Databases** | SQL Server / Oracle health, backup verification, locks & performance | ⏳ Upcoming | — | 
+| **16** | **Enterprise ERP Operations** | Application tier stability, user access governance & integration checks | ⏳ Upcoming | — | 
+| **17** | **FortiGate Firewall Governance** | Security policies, NAT, IPsec / SSL VPN, `diagnose debug` CLI | ⏳ Upcoming | — | 
+| **18** | **Endpoint Security (Kaspersky KSC)** | Policy enforcement, agent health, threat containment & updates | ⏳ Upcoming | — | 
+| **19** | **Backup & Replication (Veeam)** | 3-2-1-1-0 strategy, immutability, SureBackup & restore verification | ⏳ Upcoming | — | 
+| **20–21** | **Full DR Simulation & Final Assessment** | Full branch recovery drill, RTO/RPO validation & operational sign-off | ⏳ Upcoming | — | 
+
+## Security & Sanitization Standard
+
+All published runbooks strictly use **private lab addressing (`10.x.x.x` / RFC 1918)** and sanitized topologies. No production IP addresses, internal hostnames, credentials, or organizational identifiers are included.
+
+## Connect
+
+* **LinkedIn:** [linkedin.com/in/abdelghany-omar](https://www.linkedin.com/in/abdelghany-omar/)
+
+* **GitHub:** [github.com/Eng-AbdelghanyOmar](https://github.com/Eng-AbdelghanyOmar)
