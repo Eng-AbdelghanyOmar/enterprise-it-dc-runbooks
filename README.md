@@ -4,17 +4,16 @@ A practical, field-tested **21-Day Operations & Governance Runbook** for managin
 
 > **Author:** [Abdelghany Omar](https://www.linkedin.com/in/abdelghany-omar/) — IT & Data Center Manager | M.Sc. Researcher in AI & Information Security
 >
-> **Language Note:** The field reference PDFs in `pdfs/` are written in **Arabic** for regional engineering teams, while all CLI commands, architectures, and technical terminology are in **English**.
+> **Language Note:** The field reference PDFs in the repository root are written in **Arabic** for regional engineering teams, while all CLI commands, architectures, and technical terminology are in **English**.
 
 ## Repository Structure
 
 ```
-branch-it-datacenter-runbook/
+enterprise-it-dc-runbooks/
 ├── README.md
-└── pdfs/
-    ├── Day-01-Bare-Metal-Server-Governance.pdf
-    ├── Day-02-Layer2-Switching-Network-Governance.pdf
-    └── Day-03-Layer3-Routing-Core-Switch.pdf
+├── Day-01-Bare-Metal-Server-Governance.pdf
+├── Day-02-Layer2-Switching-Network-Governance.pdf
+└── Day-03-Layer3-Routing-Core-Switch.pdf
 
 ```
 
@@ -24,9 +23,9 @@ branch-it-datacenter-runbook/
 
 | Day | Topic | Key Focus & Technologies | Status | Reference | 
 | ----- | ----- | ----- | ----- | ----- | 
-| **01** | **Bare-Metal Server Governance** | HPE iLO / Dell iDRAC, RAID levels, out-of-band health, firmware & power checks | ✅ Published | [PDF](https://www.google.com/search?q=pdfs%2FDay-01-Bare-Metal-Server-Governance.pdf) | 
-| **02** | **Layer 2 Switching & Network Governance** | VLANs, Access vs. Trunk (ESXi VST), STP, LACP, Port Security, L1/CRC diagnostics (Cisco & Aruba) | ✅ Published | [PDF](https://www.google.com/search?q=pdfs%2FDay-02-Layer2-Switching-Network-Governance.pdf) | 
-| **03** | **Layer 3 Routing & Core Switch Governance** | Core SVIs vs. Firewall Sub-interfaces, Autostate, DHCP Relay (`giaddr`), Asymmetric Routing (`/30` Transit VLAN), L3 ACLs | ✅ Published | [PDF](https://www.google.com/search?q=pdfs%2FDay-03-Layer3-Routing-Core-Switch.pdf) | 
+| **01** | **Bare-Metal Server Governance** | HPE iLO / Dell iDRAC, RAID levels, out-of-band health, firmware & power checks | ✅ Published | [PDF](./Day-01-Bare-Metal-Server-Governance.pdf) | 
+| **02** | **Layer 2 Switching & Network Governance** | VLANs, Access vs. Trunk (ESXi VST), STP, LACP, Port Security, L1/CRC diagnostics (Cisco & Aruba) | ✅ Published | [PDF](./Day-02-Layer2-Switching-Network-Governance.pdf) | 
+| **03** | **Layer 3 Routing & Core Switch Governance** | Core SVIs vs. Firewall Sub-interfaces, Autostate, DHCP Relay (`giaddr`), Asymmetric Routing (`/30` Transit VLAN), L3 ACLs | ✅ Published | [PDF](./Day-03-Layer3-Routing-Core-Switch.pdf) | 
 | **04** | **SAN & NAS Storage Architecture** | LUN provisioning, iSCSI / FC, Multipathing (MPIO), latency & capacity governance | ⏳ Upcoming | — | 
 | **05** | **VMware ESXi & vCenter Architecture** | Hosts, Clusters, vSwitch / dvSwitch, HA/DRS, Datastores | ⏳ Upcoming | — | 
 | **06** | **VM Lifecycle & Resource Governance** | Templates, Snapshots hygiene, vMotion, CPU/RAM right-sizing | ⏳ Upcoming | — | 
