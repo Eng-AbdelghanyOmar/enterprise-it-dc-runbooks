@@ -26,7 +26,7 @@ enterprise-it-dc-runbooks/
 | **01** | **Bare-Metal Server Governance** | HPE iLO / Dell iDRAC, RAID levels, out-of-band health, firmware & power checks | ✅ Published | [PDF](./Day-01-Bare-Metal-Server-Governance.pdf) | 
 | **02** | **Layer 2 Switching & Network Governance** | VLANs, Access vs. Trunk (ESXi VST), STP, LACP, Port Security, L1/CRC diagnostics (Cisco & Aruba) | ✅ Published | [PDF](./Day-02-Layer2-Switching-Network-Governance.pdf) | 
 | **03** | **Layer 3 Routing & Core Switch Governance** | Core SVIs vs. Firewall Sub-interfaces, Autostate, DHCP Relay (`giaddr`), Asymmetric Routing (`/30` Transit VLAN), L3 ACLs | ✅ Published | [PDF](./Day-03-Layer3-Routing-Core-Switch.pdf) | 
-| **04** | **SAN & NAS Storage Architecture** | LUN provisioning, iSCSI / FC, Multipathing (MPIO), latency & capacity governance | ⏳ Upcoming | — | 
+| **04** | **SAN & NAS Storage Architecture** | LUN provisioning, iSCSI / FC, Multipathing (MPIO), Thin/UNMAP & Backup NAS isolation | ✅ Published | [PDF](Day-04-SAN-NAS-Storage.pdf) | 
 | **05** | **VMware ESXi & vCenter Architecture** | Hosts, Clusters, vSwitch / dvSwitch, HA/DRS, Datastores | ⏳ Upcoming | — | 
 | **06** | **VM Lifecycle & Resource Governance** | Templates, Snapshots hygiene, vMotion, CPU/RAM right-sizing | ⏳ Upcoming | — | 
 | **07** | **Week 1 Integration Review** | End-to-end hardware, network, storage & hypervisor readiness audit | ⏳ Upcoming | — | 
