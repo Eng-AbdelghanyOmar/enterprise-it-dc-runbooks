@@ -28,7 +28,7 @@ enterprise-it-dc-runbooks/
 | **03** | **Layer 3 Routing & Core Switch Governance** | Core SVIs vs. Firewall Sub-interfaces, Autostate, DHCP Relay (`giaddr`), Asymmetric Routing (`/30` Transit VLAN), L3 ACLs | ✅ Published | [PDF](./Day-03-Layer3-Routing-Core-Switch.pdf) | 
 | **04** | **SAN & NAS Storage Architecture** | LUN provisioning, iSCSI / FC, Multipathing (MPIO), Thin/UNMAP & Backup NAS isolation | ✅ Published | [PDF](Day-04-SAN-NAS-Storage.pdf) | 
 | **05** | **VMware ESXi & vCenter Architecture** | ESXi vs. VCSA, vSphere HA/DRS/EVC, VMkernel (`vmk0–vmk3`), `vSS` vs. `vDS`, 85% Datastore Rule, VAMI `:5480` Backup | ✅ Published | [PDF](./Day-05-VMware-vSphere-vCenter.pdf) | 
-| **06** | **VM Lifecycle & Resource Governance** | Templates, Snapshots hygiene, vMotion, CPU/RAM right-sizing | ⏳ Upcoming | — | 
+| **06** | **VM Lifecycle & Resource Governance** | Right-Sizing, Disk Provisioning (`Thin`/`Lazy`/`Eager`), `VMXNET3` & `PVSCSI`, Templates & `Sysprep` SID, 72h Snapshot Hygiene, `vMotion` | ✅ Published | [PDF](./Day-06-VM-Lifecycle-Resource-Governance.pdf) |
 | **07** | **Week 1 Integration Review** | End-to-end hardware, network, storage & hypervisor readiness audit | ⏳ Upcoming | — | 
 
 ### Week 2 — Identity, Core Services & Endpoints
