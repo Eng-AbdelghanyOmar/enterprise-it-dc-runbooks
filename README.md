@@ -13,8 +13,13 @@ enterprise-it-dc-runbooks/
 ├── README.md
 ├── Day-01-Bare-Metal-Server-Governance.pdf
 ├── Day-02-Layer2-Switching-Network-Governance.pdf
-└── Day-03-Layer3-Routing-Core-Switch.pdf
-
+├── Day-03-Layer3-Routing-Core-Switch.pdf
+├── Day-04-SAN-NAS-Storage.pdf
+├── Day-05-VMware-vSphere-vCenter.pdf
+├── Day-06-VM-Lifecycle-Resource-Governance.pdf
+├── Day-07-Week1-Integration-Review.pdf
+├── LICENSE
+└── .gitignore
 ```
 
 ## 21-Day Mastery Roadmap
