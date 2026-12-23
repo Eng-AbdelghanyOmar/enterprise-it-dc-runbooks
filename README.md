@@ -19,7 +19,7 @@ enterprise-it-dc-runbooks/
 ├── Day-06-VM-Lifecycle-Resource-Governance.pdf
 ├── Day-07-Week1-Integration-Review.pdf
 ├── Day-08-Active-Directory-AD-DS.pdf
-├── Day-09-DNS-GPO-File-Services.pdf
+├── Day-09-DNS-DHCP-GPO.pdf
 ├── LICENSE
 └── .gitignore
 ```
@@ -43,7 +43,7 @@ enterprise-it-dc-runbooks/
 | Day | Topic | Key Focus & Technologies | Status | Reference | 
 | ----- | ----- | ----- | ----- | ----- | 
 | **08** | **Active Directory (AD DS)** | Domain Controllers, FSMO roles, Sites & Services, replication health | ✅ Published | [PDF](./Day-08-Active-Directory-AD-DS.pdf) | 
-| **09** | **DNS, DHCP & Group Policy (GPO)** | Scope governance, DNS hygiene, GPO precedence & security baselines | ✅ Published | [PDF](./Day-09-DNS-GPO-File-Services.pdf) | 
+| **09** | **DNS, DHCP & Group Policy (GPO)** | Scope governance, DNS hygiene, GPO precedence & security baselines | ✅ Published | [PDF](./Day-09-DNS-DHCP-GPO.pdf) | 
 | **10** | **File Server & Share Governance** | NTFS vs. Share permissions, DFS, quotas & access auditing | ⏳ Upcoming | — | 
 | **11** | **Exchange Server Operations** | Mail flow, Database Availability Groups (DAG), transport diagnostics | ⏳ Upcoming | — | 
 | **12** | **End-User Devices & Printers** | Workstation standards, imaging, domain join & print server governance | ⏳ Upcoming | — | 
