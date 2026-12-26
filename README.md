@@ -24,6 +24,7 @@ enterprise-it-dc-runbooks/
 ├── Day-11-Exchange-Server.pdf
 ├── Day-12-Exchange-Operations-Troubleshooting.pdf
 ├── Day-13-Endpoints-BitLocker-Printers.pdf
+├── Day-14-Week2-Integration-Review.pdf
 ├── LICENSE
 └── .gitignore
 ```
@@ -51,7 +52,8 @@ enterprise-it-dc-runbooks/
 | **10** | **File Server & Share Governance** | NTFS vs. Share permissions, DFS, quotas & access auditing | ✅ Published | [PDF](./Day-10-File-Server-Share-Folders.pdf) | 
 | **11** | **Exchange Server Operations** | Mail flow, Database Availability Groups (DAG), transport diagnostics  | ✅ Published | [PDF](./Day-11-Exchange-Server.pdf) | 
 | **12** | **End-User Devices & Printers** | Workstation standards, imaging, domain join & print server governance | ✅ Published | [PDF](./Day-12-Exchange-Operations-Troubleshooting.pdf) | 
-| **13–14** | **Week 2 Integration Review** | Identity, messaging & endpoint troubleshooting drills | ✅ Published | [PDF](./Day-13-Endpoints-BitLocker-Printers.pdf) | 
+| **13** | **Endpoints, Laptops, BitLocker & Printers** | Domain join, Print Server, BitLocker AD escrow & onboarding | ✅ Published | [PDF](./Day-13-Endpoints-BitLocker-Printers.pdf) |
+| **14** | **Week 2 Integration Review** | Finance onboarding scenario, 4 troubleshooting cases & Week 3 readiness | ✅ Published | [PDF](./Day-14-Week2-Integration-Review.pdf) |
 
 ### Week 3 — Databases, ERP, Security & Disaster Recovery
 
