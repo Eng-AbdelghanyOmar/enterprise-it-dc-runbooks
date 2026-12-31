@@ -26,6 +26,7 @@ enterprise-it-dc-runbooks/
 ├── Day-13-Endpoints-BitLocker-Printers.pdf
 ├── Day-14-Week2-Integration-Review.pdf
 ├── Day-15-Databases-SQL-Oracle.pdf
+├── Day-16-ERP-Systems.pdf
 ├── LICENSE
 └── .gitignore
 ```
@@ -61,7 +62,7 @@ enterprise-it-dc-runbooks/
 | Day | Topic | Key Focus & Technologies | Status | Reference | 
 | ----- | ----- | ----- | ----- | ----- | 
 | 15 | Enterprise Databases | SQL Server / Oracle health, backup verification, locks & performance | ✅ Published | [Day-15-Databases-SQL-Oracle.pdf](./Day-15-Databases-SQL-Oracle.pdf) | 
-| **16** | **Enterprise ERP Operations** | Application tier stability, user access governance & integration checks | ⏳ Upcoming | — | 
+| **16** | **Enterprise ERP Operations** | Application tier stability, user access governance & integration checks | ✅ Published | [Day-16-ERP-Systems.pdf](./Day-16-ERP-Systems.pdf) | 
 | **17** | **FortiGate Firewall Governance** | Security policies, NAT, IPsec / SSL VPN, `diagnose debug` CLI | ⏳ Upcoming | — | 
 | **18** | **Endpoint Security (Kaspersky KSC)** | Policy enforcement, agent health, threat containment & updates | ⏳ Upcoming | — | 
 | **19** | **Backup & Replication (Veeam)** | 3-2-1-1-0 strategy, immutability, SureBackup & restore verification | ⏳ Upcoming | — | 
